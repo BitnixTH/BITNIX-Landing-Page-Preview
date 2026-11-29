@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "requestDemo": { "enabled": false },
+  "requestDemoAppsScript": { "enabled": false, "endpoint": null },
+  "endpoint": null,
+  "challengeSiteKey": null,
+  "privacyNotice": {
+    "state": "draft",
+    "version": "request-demo-v5.10-draft",
+    "approval": null,
+    "publication": null
+  }
+}
